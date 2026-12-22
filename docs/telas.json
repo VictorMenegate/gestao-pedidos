@@ -1,0 +1,8 @@
+{ "telas": [
+  { "nome": "inicio", "rota": "/" },
+  { "nome": "margem", "rota": "/?canal=vitrine&ordem=margem" },
+  { "nome": "repetidos", "rota": "/repetidos" },
+  { "nome": "canais", "rota": "/canais" },
+  { "nome": "produtos", "rota": "/produtos" },
+  { "nome": "novo", "rota": "/novo" }
+] }
